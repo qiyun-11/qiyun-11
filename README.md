@@ -1,27 +1,25 @@
-## Hi there👋
-Qiyun-11 here.
+# hi there、
 
-## I'm an undergraduate student majoring in Integrated Circuit. Grade 1 now.
+我是**qiyun-11**。集成电路专业大一，你问我什么学校？太烂了不想提
 
-## I'm interested in low-level software, embedded systems, and digital hardware. I enjoy figuring out how things work under the hood and building things from scratch.
+🔭 正在开发 micro-event。
+🌱 正在学习 Verilog、FPGA 和计算机体系结构。
+💬 有什么有意思的嵌入式或者 RTL 项目？欢迎交流。
+⚡ 关心性能、资源开销、接口契约和代码整洁度。
+💀 国内工科教育简直他妈是个笑话。
+🤡 而大学生电子设计竞赛更是个笑话。（仅限控制类）
 
-- 🔭 I'm currently working on micro-event, a lightweight event-driven framework for bare-metal embedded systems.
-- 🌱 I'm currently learning Verilog, FPGA design, computer architecture, and RISC-V.
-- 👯 I'm open to collaborating on embedded C, bare-metal programming, and FPGA-related projects.
-- 🤔 I'm always looking to learn more about firmware architecture, data structures, and digital design.
-- 💬 Ask me about STM32, bare-metal C, peripheral drivers, LVGL, or micro-event.
-- 📫 Feel free to reach out through GitHub!
-- ⚡ Fun fact: I care not only about whether the code works, but also about its resource costs, performance, API contracts, and code cleanliness.
--->
+少点屁话，多做工程。
 
-我是一名**集成电路专业的本科生**。目前大一。
+# hi there 👋
 
-对底层软件、嵌入式系统和数字硬件感兴趣。我喜欢研究事物在底层是如何工作的，也喜欢从零开始构建一些东西。
+I'm **qiyun-11**, a freshman majoring in Integrated Circuit Science and Engineering. Not gonna name my university — it's just that bad.
 
-- 🔭 我目前正在开发 [micro-event](https://github.com/qiyun-11/micro-event)，一个面向裸机嵌入式系统的轻量级事件驱动框架。
-- 🌱 我目前正在学习 Verilog、FPGA 设计、计算机体系结构和 RISC-V。
-- 👯 我愿意参与嵌入式 C、裸机编程以及 FPGA 相关项目的协作。
-- 🤔 我希望继续深入学习固件架构、数据结构和数字电路设计。
-- 💬 你可以和我交流 STM32、裸机 C、外设驱动、LVGL 或 micro-event。
-- 📫 欢迎通过 GitHub 与我交流！
-- ⚡ 有趣的事情：我不仅关心代码能否正常工作，更关心它的资源开销、运行性能、接口规范，以及代码本身是否足够整洁。
+- 🔭 Currently working on `micro-event`.
+- 🌱 Learning Verilog, FPGA, and computer architecture.
+- 💬 Got any interesting embedded systems or RTL projects? Feel free to reach out!
+- ⚡ I care about performance, resource usage, API contracts, and clean code.
+- 💀 Engineering education in China is a fucking joke.
+- 🤡 And college electronic design competitions are an even bigger joke. (The control category, at least.)
+
+**Less bullshit, more engineering.**
