@@ -1,4 +1,4 @@
-## Hi there
+## Hi there👋
 Qiyun-11 here.
 
 ## I'm an undergraduate student majoring in Integrated Circuit. Grade 1 now.
@@ -14,11 +14,11 @@ Qiyun-11 here.
 - ⚡ Fun fact: I care not only about whether the code works, but also about its resource costs, performance, API contracts, and code cleanliness.
 -->
 
-# 嗨，你好 👋 我是 qiyun-11
+# 👋 qiyun-11
 
 我是一名**集成电路专业的本科生**。目前大一。
 
-我对底层软件、嵌入式系统和数字硬件感兴趣。我喜欢研究事物在底层是如何工作的，也喜欢从零开始构建一些东西。
+对底层软件、嵌入式系统和数字硬件感兴趣。我喜欢研究事物在底层是如何工作的，也喜欢从零开始构建一些东西。
 
 - 🔭 我目前正在开发 [micro-event](https://github.com/qiyun-11/micro-event)，一个面向裸机嵌入式系统的轻量级事件驱动框架。
 - 🌱 我目前正在学习 Verilog、FPGA 设计、计算机体系结构和 RISC-V。
