@@ -14,8 +14,6 @@ Qiyun-11 here.
 - ⚡ Fun fact: I care not only about whether the code works, but also about its resource costs, performance, API contracts, and code cleanliness.
 -->
 
-# 👋 qiyun-11
-
 我是一名**集成电路专业的本科生**。目前大一。
 
 对底层软件、嵌入式系统和数字硬件感兴趣。我喜欢研究事物在底层是如何工作的，也喜欢从零开始构建一些东西。
